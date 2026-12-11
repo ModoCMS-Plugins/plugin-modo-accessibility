@@ -1,0 +1,27 @@
+{
+  "id": "modo-accessibility",
+  "name": "Modo Accessibility",
+  "version": "1.0.0",
+  "author": "multicolor-rgb",
+  "author_url": "https://ko-fi.com/multicolorplugins",
+  "plugin_url": "https://github.com/ModoCMS-Plugins/plugin-modo-accessibility",
+  "donate_url": "https://ko-fi.com/multicolorplugins",
+  "entry": "modo-accessibility.php",
+  "license": "MIT",
+  "description": "Lokalny widget dostępności — większy tekst, kontrast, skala szarości, podkreślone linki, czytelna czcionka i ograniczenie animacji.",
+  "description_en": "Local accessibility toolbar — text size, contrast, grayscale, underline, readable font and reduced motion.",
+  "languages": ["pl", "en"],
+  "tags": ["accessibility", "wcag", "a11y", "contrast", "toolbar"],
+  "credits": [
+    {
+      "name": "All in One Accessibility",
+      "author": "Skynet",
+      "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-All_in_One_Accessibility",
+      "note": "Functional inspiration only; independent implementation for Modo CMS."
+    }
+  ],
+  "requires": {
+    "php": ">=8.0",
+    "modo": ">=3.0"
+  }
+}
